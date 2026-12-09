@@ -26,7 +26,7 @@ MaterialVariant in Roblox, never from the mesh.
 | `tools/` | Python and Blender scripts (each one documents its arguments in its header). |
 | `animation/` | `rig_idle.py` (skeletons + idles, 3 worked examples: feline, magma feline, mammoth), `render_idle.py` (Blender preview), `make_video.sh` (ffmpeg). |
 | `roblox/` | `import_pet.luau` (mesh upload + test bench), `import_anim.luau` (animation upload + bench), `place_idle_pet.luau` (places a rigged pet that plays its idle). |
-| `references/` | 15 low poly reference sheets (`sheet.webp`) with their crop boxes (`view_boxes.json`). |
+| `references/` | 5 low poly reference sheets (`sheet.webp`) with their crop boxes (`view_boxes.json`). |
 | `examples/smilodon/` | Meshy request, palettes (Meshy classes and final colours), touch-ups: a complete worked example. |
 
 The rigs in `animation/rig_idle.py` were placed on the joints of the author's own Meshy results: your Meshy output
